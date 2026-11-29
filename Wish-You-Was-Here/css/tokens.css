@@ -1,0 +1,119 @@
+/* =====================================================================
+   tokens.css — Design Tokens: Wish You Wash Here
+   Aesthetic: Skeuomorphic Web 2.0 + Metallic Corporate
+   Palet, tipografi, elevasi, dan radius disesuaikan untuk kenyamanan visual.
+   ===================================================================== */
+
+:root {
+  /* -------------------------------------------------------------------
+     1. PALET MEREK (BRAND & ACCENT)
+     Cyan korporat (#0099d8) sebagai warna utama brand & CTA primer.
+     Secondary (#005f87) untuk aksen gelap & teks penekanan.
+     ------------------------------------------------------------------- */
+  --color-primary:         #0099d8;
+  --color-primary-hover:   #0077a8;
+  --color-primary-active:  #005f87;
+  --color-primary-subtle:  #e5f5fc;
+  --color-secondary:       #005f87;
+  --color-secondary-hover: #004663;
+
+  /* -------------------------------------------------------------------
+     2. PERMUKAAN & KANVAS
+     Header & footer fullscreen, kanvas tengah luas dan bersih.
+     ------------------------------------------------------------------- */
+  --color-bg:              #f4f6f8;
+  --color-surface:         #eaeaea; /* Bilah metallik perak */
+  --color-surface-hover:   #f0f0f0;
+  --color-surface-2:       #ffffff; /* Kartu elevated */
+  --color-surface-3:       #e2e8ec;
+
+  /* -------------------------------------------------------------------
+     3. TEKS (WCAG AA & AAA)
+     ------------------------------------------------------------------- */
+  --color-text:            #333333;
+  --color-text-secondary:  #555555;
+  --color-text-muted:      #767676;
+  --color-text-on-primary: #ffffff;
+  --color-text-link:       #0077a8;
+
+  /* -------------------------------------------------------------------
+     4. GARIS PEMBATAS (BORDER)
+     ------------------------------------------------------------------- */
+  --color-border:          #cccccc;
+  --color-border-strong:   #999999;
+  --color-border-subtle:   #e2e8ec;
+
+  /* -------------------------------------------------------------------
+     5. STATUS SEMANTIK & ELEMEN BERWARNA
+     ------------------------------------------------------------------- */
+  --color-success:         #28a745;
+  --color-success-subtle:  #eaf6ed;
+  --color-success-text:    #155724;
+
+  --color-warning:         #d39e00;
+  --color-warning-subtle:  #fff9e6;
+  --color-warning-text:    #856404;
+
+  --color-error:           #dc3545;
+  --color-error-subtle:    #fdf0f1;
+  --color-error-text:      #721c24;
+
+  --color-info:            #17a2b8;
+  --color-info-subtle:     #e8f6f8;
+  --color-info-text:       #0c5460;
+
+  /* Status Pesanan Khas */
+  --status-dipesan:        #0077a8;
+  --status-diterima:       #d39e00;
+  --status-selesai:        #28a745;
+  --status-diambil:        #5a6268;
+  --status-batal:          #dc3545;
+
+  /* -------------------------------------------------------------------
+     6. TIPOGRAFI
+     ------------------------------------------------------------------- */
+  --font-display:          Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --font-body:             Arial, "Helvetica Neue", Helvetica, sans-serif;
+  --font-mono:             "Courier New", Courier, monospace;
+
+  --font-size-display:     2.25rem;
+  --font-size-h1:          1.75rem;
+  --font-size-h2:          1.25rem;
+  --font-size-h3:          1.0625rem;
+  --font-size-body:        0.9375rem;
+  --font-size-sm:          0.8125rem;
+  --font-size-caption:     0.75rem;
+
+  /* -------------------------------------------------------------------
+     7. ELEVASI & BAYANGAN
+     ------------------------------------------------------------------- */
+  --shadow-none:           none;
+  --shadow-sm:             0 2px 4px rgba(0, 0, 0, 0.08);
+  --shadow-md:             0 4px 8px rgba(0, 0, 0, 0.12);
+  --shadow-lg:             0 8px 16px rgba(0, 0, 0, 0.15);
+  --shadow-xl:             0 12px 24px rgba(0, 0, 0, 0.20);
+  --shadow-inset:          inset 0 1px 3px rgba(0, 0, 0, 0.12);
+  --shadow-focus:          0 0 0 3px rgba(0, 153, 216, 0.45);
+
+  /* -------------------------------------------------------------------
+     8. RADIUS (SUDUT TUMPUL HALUS 10-12px UNTUK TOMBOL & STATUS)
+     Sesuai audit: tidak kaku (bukan 0-2px) dan bukan pill lonjong.
+     ------------------------------------------------------------------- */
+  --radius-none:           0;
+  --radius-xs:             4px;
+  --radius-sm:             8px;
+  --radius-md:             10px;  /* Standar tombol, status badge, dan kontrol */
+  --radius-lg:             12px;
+  --radius-full:           9999px;
+
+  /* -------------------------------------------------------------------
+     9. TATA LETAK & LEBAR KONTEN
+     Header & footer bebas margin (fullscreen fluid).
+     Overall margin dipotong setengah (area konten diperlebar jadi ~1180px).
+     Pricelist menyesuaikan proporsi (~1020px).
+     ------------------------------------------------------------------- */
+  --overall-content-width:   1180px;
+  --pricelist-content-width: 1020px;
+  --transition-fast:         150ms ease-in-out;
+  --transition-normal:       200ms ease-in-out;
+}

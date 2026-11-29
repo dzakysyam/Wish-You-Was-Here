@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wish You Wash Here: Laundry Kiloan Mandiri &amp; Nota Digital</title>
+  <meta name="description" content="Pesan laundry kiloan mandiri tanpa antre kasir, mesin cuci terpisah per pelanggan, nota digital anti hilang, dan pantau status langsung dari ponsel">
+
+  <!-- Aset lokal: CSS Tokens & Komponen Web 2.0 Metallic Cyan -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <!-- Wadah Layar Utama Aplikasi (Dirender dinamis oleh js/app.js) -->
+  <main id="screen"></main>
+
+  <!-- Layer Dialog Modal Universal (Esc / Klik latar belakang untuk menutup) -->
+  <div id="modal-layer" class="modal-scrim" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal-box"></div>
+  </div>
+
+  <!-- Area Notifikasi Toast Interaktif -->
+  <div id="toast-area" class="toast-area" role="status" aria-live="polite"></div>
+
+  <!-- Supabase JS Client v2 (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- GSAP 3.14 + Plugin Resmi (ScrollTrigger, SplitText, ScrambleTextPlugin) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrambleTextPlugin.min.js"></script>
+
+  <!-- Lucide Open-Source Icons (UMD CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Motion (Framer Motion Vanilla JS Spring Physics Engine via ESM) -->
+  <script type="module">
+    import { animate, spring, stagger } from "https://cdn.jsdelivr.net/npm/motion@12/+esm";
+    window.MotionLib = { animate, spring, stagger };
+    window.dispatchEvent(new CustomEvent("motionlib:ready"));
+  </script>
+
+  <!-- Pustaka Script: logika bisnis -> adapter Supabase -> animasi GSAP -> 3D login -> antarmuka -->
+  <script src="js/logic.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/login3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
