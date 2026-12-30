@@ -501,7 +501,7 @@ const Animations = {
     const activateStep = (card) => {
       stepCards.forEach((c) => c.classList.toggle("is-active", c === card));
       if (badgeEl && card.dataset.craftBadge) {
-        badgeEl.innerHTML = card.dataset.craftBadge;
+        badgeEl.textContent = card.dataset.craftBadge;
       }
       if (captionEl && card.dataset.craftCaption) {
         captionEl.textContent = card.dataset.craftCaption;
